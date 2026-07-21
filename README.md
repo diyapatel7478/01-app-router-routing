@@ -1,36 +1,84 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next.js - Topic 1: App Router & Routing
 
-## Getting Started
+## Objective
 
-First, run the development server:
+Learn the fundamentals of the Next.js App Router and understand how file-based routing works to build modern web applications.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## What is App Router?
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+The App Router is the routing system introduced in Next.js. It uses the `app` directory to create routes based on the project's folder structure. Each folder represents a route, and each `page.tsx` file becomes a page in the application.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## Topics Covered
 
-To learn more about Next.js, take a look at the following resources:
+### 1. App Router
+- Introduction to App Router
+- Understanding the `app` directory
+- Difference between App Router and Pages Router
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 2. Project Structure
+- `app/`
+- `public/`
+- `package.json`
+- `tsconfig.json`
+- `next.config.ts`
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### 3. File-Based Routing
+- Creating routes using folders
+- Mapping folders to URLs automatically
 
-## Deploy on Vercel
+### 4. Static Routes
+Created pages such as:
+- Home
+- About
+- Contact
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### 5. Navigation
+- Client-side navigation using `next/link`
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### 6. Dynamic Routes
+- Dynamic routing using `[id]`
+
+### 7. Route Groups
+- Organizing routes with route groups
+
+### 8. Loading UI
+- Using `loading.tsx`
+
+### 9. Not Found Page
+- Creating a custom `not-found.tsx`
+
+---
+
+## Practical Exercise
+
+- Created multiple pages using the App Router.
+- Implemented navigation between pages.
+- Practiced static and dynamic routing.
+- Organized routes using folders.
+- Added loading and custom 404 pages.
+
+---
+
+## Learning Outcome
+
+After completing this topic, I can:
+
+- Understand the App Router architecture.
+- Create pages using file-based routing.
+- Navigate between routes.
+- Build dynamic routes.
+- Organize routes efficiently.
+- Handle loading and not-found states.
+
+---
+
+## Tech Stack
+
+- Next.js 16
+- React
+- TypeScript
+- Tailwind CSS
